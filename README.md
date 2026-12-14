@@ -32,3 +32,7 @@ Télécharge à nouveau l'APK depuis le même lien et installe-le par-dessus : t
 ## iPhone
 
 Pas encore disponible sur iPhone.
+
+---
+
+**Confidentialité et mentions légales** : [LEGAL.md](LEGAL.md) — Ihsan est gratuit, sans publicité, sans compte, et ne collecte aucune donnée personnelle.
